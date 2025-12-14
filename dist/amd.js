@@ -539,12 +539,12 @@ var FacebookAdsApi = function () {
   createClass(FacebookAdsApi, null, [{
     key: "VERSION",
     get: function get() {
-      return "v22.0";
+      return "v24.0";
     }
   }, {
     key: "SDK_VERSION",
     get: function get() {
-      return "22.0.0";
+      return "24.0.0";
     }
   }, {
     key: "GRAPH",
